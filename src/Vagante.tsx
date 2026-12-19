@@ -57,18 +57,18 @@ setTema([tecnico,outros])
            <blockquote className="m-4 border-gray-400 pl-4 italic text-black">
   "Apenas um Programador tentando escrever"
 </blockquote>
-          <div>
+          <div className='text-white'>
            
             <button
               type="button"
-              className={`text-black ${cor[0]} bg-[#DFE5F0] hover:brightness-110 focus:outline-none focus:ring-4 focus:ring-gray-300 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2`}
+              className={` ${cor[0]} bg-[#DFE5F0] hover:brightness-110 focus:outline-none focus:ring-4 focus:ring-gray-300 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2`}
               onClick={() => Chancefilter("tecnico")}
             >
               Técnicos
             </button>
             <button
               type="button"
-              className={`text-black ${cor[1]} bg-[#DFE5F0] hover:brightness-110 focus:outline-none focus:ring-4 focus:ring-gray-300 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2`}
+              className={`${cor[1]} bg-[#DFE5F0] hover:brightness-110 focus:outline-none focus:ring-4 focus:ring-gray-300 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2`}
               onClick={() => Chancefilter("outros")}
             >
               Outros
